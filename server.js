@@ -6,6 +6,8 @@ const PORT = 3000;
 
 app.use(cors());
 app.use(express.json());
+const path = require('path');
+app.use(express.static(path.join(__dirname, 'public')));
 
 // Datos en memoria para pruebas (simulan la base de datos de InvenTech)
 const usuarios = [
